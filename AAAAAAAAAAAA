@@ -1,0 +1,27 @@
+print('hello world!')
+print('i have no idea what i'm doing and genshin impact should add a skip button like honkai star rail, mihoyo made them both but why give only hsr the skip button?')
+#bellow is the variable
+gamtek_current_iteration = 0
+iteration_gamtek_have_to_go_through = 4
+
+#bellow is the loop(new reference: Laprak)
+while current_iteration <= iteration_gamtek_have_to_go_through - 2: 
+  print(Current_Iteration)
+  print('tidak tidur dua hari kerja Gamtek, akhirnya cuman dapat 75 wak')
+  current_iteration += 1
+
+print (current_iteration)
+
+# normal loop below
+for i in range(4):
+  print(i)
+
+#branching
+progress_status = ['Selesai Laprak', 'ACC+ Semua'] 
+
+if 'Selesai semua' in Progress_status: 
+  print('alhamdulillah, lanjut Laprak')
+elif 'Revisi' in Progress_status: 
+  print('semoga aslab dan dosennya selamat ke rumah')
+else: 
+  print('ya Allah, jangan sampai saya bakar Indonesia karena ini tugas')
